@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Modern Luxury E-commerce</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-mesh"></div>
+
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <button class="mobile-menu-btn icon-btn" id="mobileMenuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+            
+            <a href="#" class="logo">Aura</a>
+            
+            <div class="desktop-nav">
+                <a href="#shop" class="nav-link active">Shop</a>
+                <a href="#collections" class="nav-link">Collections</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#journal" class="nav-link">Journal</a>
+            </div>
+            
+            <div class="nav-actions">
+                <div class="search-bar">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Search products..." class="search-input" id="desktopSearch">
+                </div>
+                
+                <button class="icon-btn" id="themeToggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" id="sunIcon"></i>
+                    <i data-lucide="moon" id="moonIcon" style="display: none;"></i>
+                </button>
+                
+                <button class="icon-btn" id="cartBtn" aria-label="Open Cart">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-search">
+            <i data-lucide="search"></i>
+            <input type="text" placeholder="Search..." id="mobileSearch">
+        </div>
+        <div class="mobile-nav-links">
+            <a href="#shop" onclick="document.getElementById('mobileMenuBtn').click();">Shop</a>
+            <a href="#collections" onclick="document.getElementById('mobileMenuBtn').click();">Collections</a>
+            <a href="#about" onclick="document.getElementById('mobileMenuBtn').click();">About</a>
+            <a href="#journal" onclick="document.getElementById('mobileMenuBtn').click();">Journal</a>
+        </div>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+        <div class="container filter-inner" id="filterContainer"></div>
+    </div>
+
+    <main class="container" id="shop">
+        <div class="product-grid" id="productGrid"></div>
+    </main>
+
+    <!-- Collections Section -->
+    <section id="collections" class="container" style="padding: 4rem 1.5rem; text-align: center; min-height: 40vh; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--border);">
+        <h2 class="font-serif" style="font-size: 2.5rem; margin-bottom: 1rem;">Curated Collections</h2>
+        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Discover our thoughtfully assembled collections designed to elevate every aspect of your daily life. New collections arriving soon.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container" style="padding: 4rem 1.5rem; text-align: center; min-height: 40vh; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--border);">
+        <h2 class="font-serif" style="font-size: 2.5rem; margin-bottom: 1rem;">Our Story</h2>
+        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Aura was born from a desire to bring mindful design and uncompromising quality to everyday essentials. We believe in taking the time to source the best materials and partners.</p>
+    </section>
+
+    <!-- Journal Section -->
+    <section id="journal" class="container" style="padding: 4rem 1.5rem; text-align: center; min-height: 40vh; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--border);">
+        <h2 class="font-serif" style="font-size: 2.5rem; margin-bottom: 1rem;">The Journal</h2>
+        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Insights, inspirations, and stories from the world of Aura. Check back soon for our latest articles and features.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Aura</h3>
+                    <p>Elevating daily life with mindfully crafted, premium quality pieces for the modern lifestyle.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2 class="font-serif">Your Cart</h2>
+            <button class="icon-btn" id="closeCartBtn"><i data-lucide="x"></i></button>
+        </div>
+        
+        <div class="cart-empty" id="cartEmpty">
+            <i data-lucide="shopping-bag"></i>
+            <p>Your cart is empty.</p>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+        
+        <div class="cart-footer">
+            <div class="cart-summary-line">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="cart-summary-line">
+                <span>Estimated Tax (8%)</span>
+                <span id="cartTax">$0.00</span>
+            </div>
+            <div class="cart-total-line">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn-checkout">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="productModal">
+        <button class="modal-close" id="closeModalBtn"><i data-lucide="x"></i></button>
+        <div class="pm-image-wrap">
+            <img src="" id="pmImage" alt="Product">
+        </div>
+        <div class="pm-info">
+            <div class="pm-category" id="pmCategory">Category</div>
+            <h2 class="pm-title" id="pmTitle">Product Title</h2>
+            <div class="pm-rating">
+                <div class="stars" id="pmStars"></div>
+                <span id="pmRatingText"></span>
+            </div>
+            <div class="pm-price" id="pmPrice">$0.00</div>
+            <p class="pm-desc">Experience unparalleled quality and design with this premium piece. Carefully crafted for those who appreciate the finer details in life.</p>
+            
+            <div class="pm-options">
+                <div class="pm-option-group" id="pmColorsGroup">
+                    <div class="pm-option-label">
+                        <span>Color</span>
+                        <span class="pm-option-value" id="pmColorValue">Select color</span>
+                    </div>
+                    <div class="pm-color-opts" id="pmColors"></div>
+                </div>
+                <div class="pm-option-group" id="pmSizesGroup">
+                    <div class="pm-option-label">
+                        <span>Size</span>
+                        <span class="pm-option-value" id="pmSizeValue">Select size</span>
+                    </div>
+                    <div class="pm-size-opts" id="pmSizes"></div>
+                </div>
+            </div>
+            
+            <div class="pm-action-row">
+                <div class="pm-qty">
+                    <button id="pmQtyMinus"><i data-lucide="minus"></i></button>
+                    <input type="text" value="1" readonly id="pmQtyInput">
+                    <button id="pmQtyPlus"><i data-lucide="plus"></i></button>
+                </div>
+                <button class="pm-add-btn" id="pmAddToCartBtn">
+                    <i data-lucide="shopping-bag"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i data-lucide="check-circle"></i>
+        <span>Added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
